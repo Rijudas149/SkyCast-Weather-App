@@ -2,6 +2,9 @@
 
 A beautiful, interactive web weather app with live clocks, location search with autocomplete, 5-day forecasts, and detailed weather metrics.
 
+Open [Website](https://skycast-main.netlify.app/) in your browser.
+
+
 ## Features
 
 - **Light / Dark mode** — Toggle theme or follow system preference
@@ -22,7 +25,7 @@ npm install
 npm run dev
 ```
 
-Open [http://localhost:5173](http://localhost:5173) in your browser.
+
 
 ## Build
 
